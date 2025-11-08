@@ -1,0 +1,32 @@
+[
+  {
+    "id": "p1",
+    "name": "Vibe T-Shirt",
+    "price": 199,
+    "category": "Clothing"
+  },
+  {
+    "id": "p2",
+    "name": "Vibe Hoodie",
+    "price": 799,
+    "category": "Clothing"
+  },
+  {
+    "id": "p3",
+    "name": "Wireless Earbuds",
+    "price": 1299,
+    "category": "Electronics"
+  },
+  {
+    "id": "p4",
+    "name": "Travel Mug",
+    "price": 399,
+    "category": "Accessories"
+  },
+  {
+    "id": "p5",
+    "name": "Phone Case",
+    "price": 299,
+    "category": "Accessories"
+  }
+]
